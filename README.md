@@ -1,7 +1,7 @@
 [README.md](https://github.com/user-attachments/files/26610451/README.md)
 <div align="center">
 
-# FORGE — Portfolio OS
+# FORGE — Portfolio OS beta
 
 **An open-source portfolio management platform for indie hackers and micro-SaaS builders.**
 
